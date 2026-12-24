@@ -4,6 +4,14 @@ This project is a reproducible, discrete-time simulation of one intersection wit
 
 The implementation is intentionally simplified and is **not** designed to control a real intersection. It does not use SUMO, reinforcement learning, cameras, or physics-based road models.
 
+## Preview
+
+![Intelligent Traffic Light Optimization dashboard](results/project_3_traffic_light_optimization.png)
+
+## Project roadmap
+
+![Intelligent Traffic Light Optimization architecture roadmap](results/roadmap_3_traffic_light_optimization_en.png)
+
 ## Problem Statement
 
 Cars arrive independently in two FIFO queues. Only one direction receives a green signal at a time. The baseline alternates between fixed 30-second green phases and 3-second clearance intervals. The adaptive controller uses a 10-second minimum green, a 50-second maximum green, and switches when the opposing queue is at least two vehicles larger or when the active queue is empty and the opposing queue is non-empty.
